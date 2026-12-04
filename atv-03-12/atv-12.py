@@ -50,12 +50,12 @@ class ProdutoDigital(Produto):
 
 # Criando uma lista de produtos
 produtos = [
-    ProdutoFisico("Livrinho Turma da Mônica: Lendas Brasileiras", 12, 0.5),
-    ProdutoFisico("Camiseta", 22, 0.2),
-    ProdutoDigital("E-book", 20, 5),
-    ProdutoDigital("Software", 100, 500)
+    ProdutoFisico("Livrinho Turma da Mônica: Lendas Brasileiras: ", 12, 0.5),
+    ProdutoFisico("Camiseta: ", 22, 0.2),
+    ProdutoDigital("E-book: ", 20, 5),
+    ProdutoDigital("Software: ", 100, 500)
 ]
 
 # Apresentando o preço final de cada produto
 for produto in produtos:
-    print(produto.nome, produto.calcular_preco_final())
+    print(produto.nome, f"{produto.calcular_preco_final():.2f}")

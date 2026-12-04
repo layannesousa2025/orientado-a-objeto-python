@@ -20,7 +20,7 @@
 
 
 print("-------------")
-print("Bem-vindo ao sistema escolar!")
+print("Bem-vindo ao sistema escolar!!!")
 print("-------------")
 
 
